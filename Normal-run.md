@@ -1,0 +1,14 @@
+
+    cd <host_machine_ws>/src/linorobot2
+    colcon build
+    . install/setup.bash
+
+Remember! it is only necessary to build inside the linorobot2 repo and not outside in the root of the workspace folder, as this will build all packages, including rplidar and microros, which we do not need or want to do.
+    
+### For running robot with remote rviz, joystick control, and SLAM
+    ros2 launch linorobot2_bringup bringup_multi.launch.py joy:=true
+
+If you wish to navigate later on, then run the following command in a new cmd windows (still keep the others open):
+
+    ros2 launch nav2_bringup navigation_launch.py
+    

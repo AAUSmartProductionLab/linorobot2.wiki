@@ -7,7 +7,14 @@ The Polybot robots use a custom configured linorobot package and firmware that c
 
 All Polybot robots consist of a robot computer (Raspberry pi 4 model B) that runs Ubuntu 22.04 and the ROS2 version Humble Hawksbill and all necessary software and hardware should already be installed on them. 
 
-The robot computer is set up to automatically connect to a WIFI with SSID = PolyBotNet 
+The robot computer of each Polybot robot is set up to automatically connect to a WIFI with SSID = PolyBotNet
+When the Polybot robots are connected to the network, they can be accessed using SSH (make sure that your PC also is set up to allow SSH connections).
+Each Polybot robot have a unique hostname that can be used for connecting with SSH, the hostname is physically marked on the individual robots.
+
+``` console
+ssh ubuntu@polybot[ID].local
+```  
+Replace [ID] with the ID specified on the individual Polybot robots.
 
 
  # Useful programs

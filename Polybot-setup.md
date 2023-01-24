@@ -16,6 +16,8 @@ ssh ubuntu@polybot[ID].local
 ```  
 Replace [ID] with the ID specified on the individual Polybot robots.
 
+Hereafter it should then be possible do a normal run as described [here](https://github.com/AAUSmartProductionLab/linorobot2/wiki/Normal-run)
+
 
  # Useful programs
 [Angry Ip Scanner](https://angryip.org/) Is a useful program that can be used to discover the IP address of the Polybot robots.

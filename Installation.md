@@ -7,6 +7,8 @@ The easiest way to install this package on the robot computer is to run the bash
     bash install_linorobot2.bash <robot_type> <laser_sensor> <depth_sensor>
     source ~/.bashrc
 
+There is also a guide for manual installation [here](https://github.com/AAUSmartProductionLab/linorobot2/blob/galactic/ROBOT_INSTALLATION.md)
+
 robot_type:
 - `2wd` - 2 wheel drive robot.
 - `4wd` - 4 wheel drive robot.

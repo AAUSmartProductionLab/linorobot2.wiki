@@ -16,7 +16,7 @@ If you wish to navigate later on, then run the following command in a new termin
     ros2 launch nav2_bringup navigation_launch.py
 
 ### Remember!
-If this is the first run after a reboot, the microcontroller will have to be disconnected and then reconnected to the robot computer in order for it to properly connect to the ROS2 agent script. This is also indicated on the microcontroller itself as an error LED will begin to blink 
+If this is the first run after a reboot, the microcontroller will have to be disconnected and then reconnected to the robot computer in order for it to properly connect to the ROS2 agent script. This is also indicated on the microcontroller itself as an error LED will begin to blink.
 
 
 

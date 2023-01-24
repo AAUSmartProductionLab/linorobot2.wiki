@@ -21,3 +21,9 @@
     ```
     bash update_microros.bash
     ```
+# 4. The Polybot robot does not respond to any commands.
+- Make sure that the microcontroller error LED is not blinking. Replug the USB that connects the microcontroller to the robot computer.
+
+# 5. I cant see any of the topics that the robot computer should be publishing to.
+- Make sure that the microcontroller error LED is not blinking. Replug the USB that connects the microcontroller to the robot computer.
+- Otherwise, this usually happens if you are to fast at either running the SLAM or Navigation launch files before the ROS2 agent has properly started and connected to the microcontroller. A full reboot of the robot computer is necessary for fixing this problem.   

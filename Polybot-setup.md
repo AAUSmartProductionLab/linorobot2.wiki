@@ -5,7 +5,7 @@ The Polybot robots use a custom configured linorobot package and firmware that c
 * [linorobot ROS2 package](https://github.com/AAUSmartProductionLab/linorobot2)
 * [Linorobot firmware](https://github.com/AAUSmartProductionLab/linorobot2_hardware)
 
-All Polybot robots consist of a robot computer (Raspberry pi 4 model B) that runs Ubuntu 22.04 and the ROS2 version Humble Hawksbill.
+All Polybot robots consist of a robot computer (Raspberry pi 4 model B) that runs Ubuntu 22.04 and the ROS2 version Humble Hawksbill and all necessary software and hardware should already be installed on them. 
 The robot computer is set up to automatically connect to a WIFI with SSID = PolyBotNet 
 
 

@@ -1,6 +1,5 @@
 
     cd <host_machine_ws>/src/linorobot2
-    colcon build
     . install/setup.bash
 
 Remember! it is only necessary to build inside the linorobot2 repo and not outside in the root of the workspace folder, as this will build all packages, including rplidar and microros, which we do not need or want to do.

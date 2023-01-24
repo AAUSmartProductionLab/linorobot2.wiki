@@ -7,7 +7,7 @@ Remember! it is only necessary to build inside the linorobot2 repo and not outsi
 ### For running robot with remote rviz, joystick control, and SLAM
     ros2 launch linorobot2_bringup bringup_multi.launch.py joy:=true
 
-If you wish to navigate later on, then run the following command in a new cmd windows (still keep the others open):
+If you wish to navigate later on, then run the following command in a new terminal (still keep the others open):
 
     ros2 launch nav2_bringup navigation_launch.py
     
